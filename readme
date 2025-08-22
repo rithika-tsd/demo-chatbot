@@ -1,0 +1,16 @@
+chatbot/
+│── app.py             # Main Streamlit app
+│── db.py              # Database functions
+│── gemini_api.py      # Gemini API integration
+│── .env               # Environment variables
+│── requirements.txt   # Dependencies
+
+# 1. Create virtual environment
+python -m venv venv
+source venv/bin/activate   # On Windows: venv\Scripts\activate
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run Streamlit app
+streamlit run app.py
